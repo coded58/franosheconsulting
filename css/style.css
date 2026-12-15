@@ -836,7 +836,7 @@ ul {
    ============================================= */
 .growth-framework {
   padding: 2.5rem 0 3.75rem;
-  background-color: #0e261b;
+  background-color: var(--color-primary-green);
   color: var(--color-white);
 }
 
@@ -2781,7 +2781,7 @@ body.career-modal-open {
    Footer
    ============================================= */
 .footer {
-  background-color: #0e261b;
+  background-color: var(--color-primary-green);
   color: var(--color-white);
 }
 
